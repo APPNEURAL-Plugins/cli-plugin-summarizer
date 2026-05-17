@@ -1,4 +1,4 @@
-# @appneural/plugin-summarizer
+# @appneural/cli-plugin-summarizer
 
 plugin-summarizer plugin for APPNEURAL CLI
 
